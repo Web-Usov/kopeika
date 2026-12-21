@@ -567,6 +567,7 @@ export const en: Dict = {
     save: 'Save transfer',
   },
   bot: {
+    returnNotice: 'Hi! 👋 Kopeika is back! You can log expenses and track your budget again. Glad to be back! 🪙',
     description:
       'Split shared expenses without arguments or spreadsheets: on a trip, at a cabin, in a shared flat or with a group of friends.\n\n' +
       '• Free, no limits on expenses or people, no ads\n' +
